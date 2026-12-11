@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aayush-gawande-portfolio.aayushgawande12345.workers.dev/sitemap.xml
