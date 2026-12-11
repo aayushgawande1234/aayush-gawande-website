@@ -16,7 +16,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Aayush Gawande",
-    "url": "https://YOUR-DOMAIN.example/",
+    "url": "https://YOUR-WEBSITE-URL/",
+    "image": "https://YOUR-WEBSITE-URL/profile.webp",
     "description": "Electronics and technology enthusiast interested in embedded systems, robotics, automation and innovative technology projects.",
     "knowsAbout": ["Electronics", "Embedded Systems", "Robotics", "Automation", "Arduino", "ESP32"]
   }
@@ -24,13 +25,12 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Aayush Gawande home">AG<span>.</span></a>
+    <a class="brand" href="#home">AG<span>.</span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav">
       <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </header>
-
   <main>
     <section class="hero section" id="home">
       <div class="hero-copy">
@@ -41,29 +41,23 @@
         <div class="hero-actions"><a class="button primary" href="#projects">Explore my projects <span>↗</span></a><a class="button secondary" href="#about">About me</a></div>
         <p class="hero-note">Curiosity into projects. Ideas into prototypes.</p>
       </div>
-      <div class="hero-art" aria-label="Abstract technology illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="core"><span>AG</span><small>BUILD · LEARN · CREATE</small></div>
-        <div class="float-chip chip-one">ESP32</div><div class="float-chip chip-two">ROBOTICS</div><div class="float-chip chip-three">AUTOMATION</div>
+      <div class="hero-profile">
+        <div class="profile-glow"></div>
+        <img src="profile.webp" alt="Portrait of Aayush Gawande" class="profile-photo">
+        <div class="profile-caption"><span class="profile-line"></span><span>AAYUSH GAWANDE</span></div>
       </div>
       <a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a>
     </section>
-
     <section class="section intro" id="about">
-      <div class="section-kicker">01 / ABOUT</div>
-      <div class="section-content">
-        <p class="overline">A LITTLE INTRODUCTION</p>
-        <h2>Technology starts<br>with <span>curiosity.</span></h2>
+      <div class="section-kicker">01 / ABOUT</div><div class="section-content">
+        <p class="overline">A LITTLE INTRODUCTION</p><h2>Technology starts<br>with <span>curiosity.</span></h2>
         <p class="lead">Aayush Gawande is an electronics and technology enthusiast interested in embedded systems, robotics, automation and innovative technology projects.</p>
         <p class="muted">This portfolio is a growing record of experiments, prototypes, learning and ideas. It will be updated as new projects take shape.</p>
       </div>
     </section>
-
     <section class="section projects" id="projects">
-      <div class="section-kicker">02 / SELECTED PROJECTS</div>
-      <div class="section-content">
-        <p class="overline">BUILD LOG</p>
-        <h2>Things I’m <span>working on.</span></h2>
+      <div class="section-kicker">02 / SELECTED PROJECTS</div><div class="section-content">
+        <p class="overline">BUILD LOG</p><h2>Things I’m <span>working on.</span></h2>
         <p class="muted section-intro">A selection of electronics, embedded and robotics explorations. Project status and details can be expanded as each build progresses.</p>
         <div class="project-grid">
           <article class="project-card"><div class="project-number">01</div><div class="project-icon">⌂</div><h3>ESP32 Smart Home</h3><p>Exploring a connected home interface and microcontroller-based home automation.</p><div class="tags"><span>ESP32</span><span>IoT</span><span>Web UI</span></div></article>
@@ -75,27 +69,21 @@
         </div>
       </div>
     </section>
-
     <section class="section skills" id="skills">
-      <div class="section-kicker">03 / AREAS OF INTEREST</div>
-      <div class="section-content">
+      <div class="section-kicker">03 / AREAS OF INTEREST</div><div class="section-content">
         <p class="overline">LEARNING &amp; EXPLORING</p><h2>My technical <span>interests.</span></h2>
         <div class="skill-list"><div><b>01</b><span>Embedded Systems</span><small>ESP32 · Arduino · Microcontrollers</small></div><div><b>02</b><span>Robotics</span><small>Motors · Sensors · Servo Control</small></div><div><b>03</b><span>Automation &amp; IoT</span><small>Connected devices · Smart home concepts</small></div><div><b>04</b><span>Linux &amp; SBCs</span><small>Single-board computers · System setup</small></div><div><b>05</b><span>Web Technologies</span><small>Portfolio interfaces · Web dashboards</small></div></div>
         <p class="small-note">This section describes current areas of interest, not professional certifications or verified proficiency levels.</p>
       </div>
     </section>
-
     <section class="section journey" id="journey">
-      <div class="section-kicker">04 / THE JOURNEY</div>
-      <div class="section-content">
+      <div class="section-kicker">04 / THE JOURNEY</div><div class="section-content">
         <p class="overline">ALWAYS IN PROGRESS</p><h2>Learn. Experiment.<br><span>Improve.</span></h2>
         <p class="lead">This website will grow alongside my work. New builds, lessons learned, project photos and documented milestones will be added over time.</p>
       </div>
     </section>
-
     <section class="section contact" id="contact">
-      <div class="section-kicker">05 / CONTACT</div>
-      <div class="section-content">
+      <div class="section-kicker">05 / CONTACT</div><div class="section-content">
         <p class="overline">GET IN TOUCH</p><h2>Have an idea?<br><span>Let’s connect.</span></h2>
         <p class="muted">A public contact email or professional profile link can be added here when ready.</p>
         <p class="contact-placeholder">CONTACT DETAILS TO BE ADDED</p>
